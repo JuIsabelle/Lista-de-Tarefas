@@ -1,5 +1,8 @@
 # 📝 Lista de tarefas simples
 
+<img width="1867" height="903" alt="Captura de tela 2026-03-21 225909" src="https://github.com/user-attachments/assets/11143a0f-abb3-46ab-b2a1-184f2b080fe8" />
+
+
 ## 📌 Sobre o Projeto
 Este é um gerenciador de tarefas desenvolvido para colocar em prática conceitos de **Lógica de Programação** e **Desenvolvimento Web**. O objetivo foi criar uma interface intuitiva onde o usuário pudesse organizar seu dia a dia de forma rápida e eficiente.
 
